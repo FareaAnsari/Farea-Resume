@@ -1,0 +1,154 @@
+<html>
+  <head>
+    <link rel="stylesheet" href="./style.css">
+    <title>Pen</title>
+  </head>
+  
+  <body>
+
+    <header> <!--Container tag-->
+    <h1>Farea Iqbal Ahmed Ansari</h1>
+      <href>https://github.com/FareaAnsari</href>
+      <br>
+      <href>https://www.linkedin.com/in/farea-ansari-36a6a4338</href>
+    <p>Dedicated and motivated engineering student with a strong foundation in programming, web development, and core computer
+science concepts. Passionate about learning emerging technologies, solving real-world problems, and continuously
+enhancing technical and professional skills through projects, hackathons, and innovation-driven initiatives.</p>
+    </header>
+    <main> <!--Container tag-->
+      <nav> <!--Container tag, its not going to make it look like a navigation bar, you will have to write CSS for that.--> 
+      <ul>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#work-experience">Work Experience</a></li>
+        <li><a href="#internships">Internships</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <!-- Mandatory sections-->
+        <li><a href="#contact-me">Contact Me</a></li>
+        <li><a href="#admin-login" onClick="ShowAdminLogin()">Admin Login</a></li>       
+      </ul>
+      </nav>
+      <button id="toggle-theme">Toggle Theme</button>
+
+      <section id="education" class="section-style"> <!--Container tag-->
+        <h2 id="edu">Education</h2>
+
+        <h3>University of Mumbai</h3>
+        <p><b>M.H. Saboo Siddik College Of Engineering</b></p>
+        <p>B.E Information Technology</p>
+        <p>2024-2028</p>
+
+        <h3>Maharashtra College of Arts, Science and Commerce</h3>
+        <p>HSC PCMB-IT</p>
+        <p>2024</p>
+
+        <h3>Anjuman-I-Islam's BSK Girls' English High School</h3>
+        <p>SSC</p>
+        <p>2022</p>
+
+      </section>
+
+      <section id="work-experience" class="section-style"> <!--Container tag-->
+        <h2>Work Experience</h2>
+
+        <h3>EDC</h3>
+        <p>Organising Team Member</p>
+        <p>2025-2026</p>
+
+        <h3>IETE Student's Forum</h3>
+        <p>Member</p>
+        <p>2025-2026</p>
+
+        <h3>AWS Student Builder Group(SBG)</h3>
+        <p>Founding Member</p>
+        <p>2026-2027</p>
+
+      </section>
+      
+      <section id="internships" class="section-style"> <!--Container tag-->
+        <h2>Internships</h2>
+
+        <h3>Yhills Edutech</h3>
+        <p>Training and Internship</p>
+        <p>June 2026 - Aug 2026</p>
+
+      </section>
+      
+      <section id="projects" class="section-style"> <!--Container tag-->
+        <h2>Projects</h2>
+
+        <h3>Full Stack Website</h3>
+        <p>MealCourt</p>
+        <p>2025 </p>
+
+        <h3>Full Stack Website</h3>
+        <p>LifeDrop-Rapid Blood Routing</p>
+        <p>2026</p>
+
+        <h3>Full Stack Website</h3>
+        <p>Synapse AI - Cognitive Productivity Workspace</p>
+        <p>2026</p>
+
+      </section>
+      
+      <section id="contact-me" class="section-style">
+        <h2>Contact Me</h2>
+
+        <form id = "contact-form">
+          <div id="" class="drake">
+          <label>Name:</label>
+          <input type="text" id="name" required>
+          </div>
+
+          <!--Form Validation-->
+          <!-- Regular Expressions--> <!-- intermediate-->
+          <div id="">
+          <label>Email:</label>
+          <input type="email" id="email" required>
+          </div>
+
+          <div id=""> <!-- Container tag, no output, only holds other tags-->
+          <label>Message:</label>
+          <textarea id="message"></textarea> 
+          </div>
+
+          <button type="submit">Send</button> <!-- trigger a submit event-->
+        </form>
+
+      </section>
+
+      <section id="admin-login" class="section-style">
+        <h2>Admin Login</h2>
+
+        <form id="admin-form">
+        
+          <div id="username">
+          <label>Username:</label>
+          <input type="text" id="input_username" required>
+          </div>
+
+          <div id="password">
+          <label>Password:</label>
+          <input type="password" id="input_password" required>
+          </div>
+
+          <button type="submit">Submit</button>
+          
+        </form>
+      </section>
+      <section id="user-messages" class="section-style">
+        <h2>User Messages</h2>
+        <div id="user-responses">
+
+        </div>
+      </section>
+    
+    </main>
+
+    <footer> <!--Container tag-->
+      <center>Made with  ♥︎  by Farea | © 2026</center>
+    </footer>
+
+    
+    <script src="./script.js"></script>
+  </body>
+</html>
